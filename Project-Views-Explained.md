@@ -1,4 +1,4 @@
-Below is a breakdown of the [Project Board]() views and what each of them mean. This page may be updated as time goes on to match the needs of the project.
+Below is a breakdown of the [Project Board](https://github.com/orgs/Precipice-Games/projects/21) views and what each of them mean. This page may be updated as time goes on to match the needs of the project.
 
 ### Backlog
 The [Backlog](https://github.com/orgs/Precipice-Games/projects/21/views/1) is the overarching contents of all items in the project sorted in a list view. Specifically, it focuses on giving programmers the ability to view _all_ tasks and items that need to be completed. Its main purpose is to quickly identify the priority levels of items.
