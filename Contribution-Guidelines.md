@@ -17,13 +17,13 @@ In-depth Details
 - Mentioning previous commits.
 ```
 
-If you forget or decide not to follow this pattern, that is okay. It is most important that you are clear about what you are uploading it when you do.
+If you forget or decide not to follow this pattern, that is okay. It is most important that you are clear and concise.
 
 This ensures that both you and your team members are able to analyze your work weeks from now.
 
-### Linking Issues, Pull Requests, and Commits
+### Linking Issues & Pull Requests
 
-Issues and pull requests can also be mentioned in commit messages using a pound sign (#) and then the number associated with it.
+Issues and pull requests can also be mentioned in commit messages (and within themselves) using a pound sign (#) and then the number associated with it.
 
 For instance, if I wanted to mention [Issue #3](https://github.com/Precipice-Games/untitled-26/issues/3), my commit message might look something like this:
 
@@ -39,4 +39,14 @@ In-depth Details
 
 The benefit is that git automatically detects this change and hyperlinks it on the website. The same can be done for pull requests.
 
+<p>
+<img src="https://github.com/user-attachments/assets/36857565-a263-47b6-a7f1-2832126bd7ad" alt="Issue Hyperlink" width="80%" style="max-width: 100%;">
+</p>
+
 This makes it significantly easier to navigate the website, and it links that commit in the activity log of an issue or pull request, like so.
+
+### Linking Commits
+
+Commits can also be mentioned in the same fashion by using the SHA. You do not need to copy the full SHA, you can just copy the first 7 characters, which is typically what is displayed on the website, GitHub Desktop, and IDEs.
+
+Below is a gif of what that may look like.
