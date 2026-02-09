@@ -1,0 +1,42 @@
+### Overview
+
+Below is a breakdown of important practices for contributing to this repository.
+
+### Committing Guidelines
+
+Since there will likely be hundreds of commits, it's important to be clear in what you are uploading.
+
+For this project, it's recommended that you do something like the following:
+
+```
+Overview
+- Basic 1-2 lines of info summing up the changes.
+
+In-depth Details
+- More in-depth details, explaining history, systems, and more.
+- Mentioning previous commits.
+```
+
+If you forget or decide not to follow this pattern, that is okay. It is most important that you are clear about what you are uploading it when you do.
+
+This ensures that both you and your team members are able to analyze your work weeks from now.
+
+### Linking Issues, Pull Requests, and Commits
+
+Issues and pull requests can also be mentioned in commit messages using a pound sign (#) and then the number associated with it.
+
+For instance, if I wanted to mention [Issue #3](https://github.com/Precipice-Games/untitled-26/issues/3), my commit message might look something like this:
+
+```
+Overview
+- Started implementing basic tile movement.
+- This commit is related to #3.
+
+In-depth Details
+- I added basic tile movement for the puzzle system.
+- ...
+```
+
+The benefit is that git automatically detects this change and hyperlinks it on the website. The same can be done for pull requests.
+
+This makes it significantly easier to navigate the website, and it links that commit in the activity log of an issue or pull request, like so.
