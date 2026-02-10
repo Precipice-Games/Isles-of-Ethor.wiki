@@ -17,7 +17,7 @@ In-depth Details
 - Mentioning previous commits.
 ```
 
-If you forget or decide not to follow this pattern, that is okay. It is most important that you are clear and concise.
+If you don't end up following this pattern, don't worry. What's most important is that you are clear and concise.
 
 This ensures that both you and your team members are able to analyze your work weeks from now.
 
@@ -43,10 +43,23 @@ The benefit is that git automatically detects this change and hyperlinks it on t
 <img src="https://github.com/user-attachments/assets/36857565-a263-47b6-a7f1-2832126bd7ad" alt="Issue Hyperlink" width="80%" style="max-width: 100%;">
 </p>
 
-This makes it significantly easier to navigate the website, and it links that commit in the activity log of an issue or pull request, like so.
+This makes it significantly easier to navigate the website and also links that commit in the activity log of an issue or pull request, like so.
+
+<p>
+<img src="https://github.com/user-attachments/assets/290f2f34-a1d7-4258-aa67-0953dbcdf1fc" alt="Activity Log" width="60%" style="max-width: 100%;">
+</p>
+
 
 ### Linking Commits
 
 Commits can also be mentioned in the same fashion by using the SHA. You do not need to copy the full SHA, you can just copy the first 7 characters, which is typically what is displayed on the website, GitHub Desktop, and IDEs.
 
+<p>
+<img src="https://github.com/user-attachments/assets/ba294515-6c14-4009-be79-61a2c67e0be3" alt="Commit SHA" width="60%" style="max-width: 100%;">
+</p>
+
 Below is a gif of what that may look like.
+
+<p>
+<img src="https://github.com/user-attachments/assets/e1625218-1341-4c3c-90bf-1b438c1383ba" alt="Linked Commit" width="80%" style="max-width: 100%;">
+</p>
