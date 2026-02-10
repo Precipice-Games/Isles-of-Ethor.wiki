@@ -19,6 +19,10 @@ In-depth Details
 
 If you don't end up following this pattern, don't worry. What's most important is that you are clear and concise.
 
+<p>
+<img src="https://github.com/user-attachments/assets/ae86956d-b300-4683-b463-06cde18c31d5" alt="GoodPracticeBadPracticeCommit" width="80%" style="max-width: 100%;">
+</p>
+
 This ensures that both you and your team members are able to analyze your work weeks from now.
 
 ### Linking Issues & Pull Requests
@@ -42,7 +46,7 @@ The benefit is that git automatically detects this change and hyperlinks it on t
 <p>
 <img src="https://github.com/user-attachments/assets/36857565-a263-47b6-a7f1-2832126bd7ad" alt="Issue Hyperlink" width="80%" style="max-width: 100%;">
 </p>
-``
+
 This makes it significantly easier to navigate the website and also links that commit in the activity log of an issue or pull request, like so.
 
 <p>
