@@ -42,11 +42,11 @@ The benefit is that git automatically detects this change and hyperlinks it on t
 <p>
 <img src="https://github.com/user-attachments/assets/36857565-a263-47b6-a7f1-2832126bd7ad" alt="Issue Hyperlink" width="80%" style="max-width: 100%;">
 </p>
-
+``
 This makes it significantly easier to navigate the website and also links that commit in the activity log of an issue or pull request, like so.
 
 <p>
-<img src="https://github.com/user-attachments/assets/290f2f34-a1d7-4258-aa67-0953dbcdf1fc" alt="Activity Log" width="60%" style="max-width: 100%;">
+<img src="https://github.com/user-attachments/assets/290f2f34-a1d7-4258-aa67-0953dbcdf1fc" alt="Activity Log" width="70%" style="max-width: 100%;">
 </p>
 
 
