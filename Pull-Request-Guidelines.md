@@ -44,13 +44,17 @@ Additionally, if this pull request is closing an issue, preface that somewhere a
 Also be sure to link that issue to the pull request on the righthand side under **Development**.
 
 <p>
-<img src="https://github.com/user-attachments/assets/deab04a3-dc21-471a-8be2-c153956b1274" alt="Development" width="70%" style="max-width: 100%;">
+<img src="https://github.com/user-attachments/assets/deab04a3-dc21-471a-8be2-c153956b1274" alt="Development" width="50%" style="max-width: 100%;">
 </p>
 
 This will allow issues to be closed automatically when they are eventually merged back into the main branch via a pull request. It also makes it clear what progress you've made on a given issue.
 
 ### Code Reviews
 
-Code Reviews will be extremely helpful and important throughout this process. Whenever you can, request a review from a relevant teammate or version control specialist who can review the changes you are merging.
+Code Reviews will be extremely helpful and important throughout this process. Whenever you can, request a **review** from a relevant teammate or version control specialist who can review the changes you are merging. Add a reviewer using the menu on the right-hand side of the screen.
+
+<p>
+<img src="https://github.com/user-attachments/assets/eb1adfe3-83e5-4dc6-ad80-92e0c5acf148" alt="Reviewers" width="50%" style="max-width: 100%;">
+</p>
 
 This also helps in the case of **merge conflicts** (in that case, you will _definitely_ want to mention [@Nicole-Scalera](https://github.com/Nicole-Scalera)).
