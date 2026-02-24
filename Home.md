@@ -8,3 +8,5 @@ In fact, most guides are dominated by images and gifs to make the learning exper
 
 ### Where to Start
 If you are a programmer, it is **highly recommended** that you check out the [Contribution Guidelines](https://github.com/Precipice-Games/untitled-26/wiki/Contribution-Guidelines) page for the contribution standards for this repository.
+
+If you are _not_ a programmer but you are uploading assets to the repository, please check out this article.
