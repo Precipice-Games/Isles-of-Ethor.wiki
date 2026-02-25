@@ -7,6 +7,9 @@ On the righthand side of your screen, you'll find a series of links to articles 
 In fact, most guides are dominated by images and gifs to make the learning experience more enjoyable.
 
 ### Where to Start
+
+#### A. I am a Programmer
 If you are a programmer, it is **highly recommended** that you check out the [Contribution Guidelines](https://github.com/Precipice-Games/untitled-26/wiki/Contribution-Guidelines) page for the contribution standards for this repository.
 
-If you are _not_ a programmer but you are uploading assets to the repository, please check out this article.
+#### B. I am not a Programmer
+If you are _not_ a programmer but you are uploading assets to the repository, please check out [this article](https://github.com/Precipice-Games/untitled-26/blob/main/02%20Docs/01%20Articles/uploading-to-assets.md).
